@@ -1,6 +1,10 @@
 # Welcome to the 100-days-of-nautobot Wiki!
 
-## 2025 Segment 1 Hall of Fame 
+## Segment 1 Hall of Fame - February 2025
+
+- Mohammed Ashfaq Mohsin [LinkedIn Post](https://www.linkedin.com/posts/mohammed-ashfaq-mohsin_jobstobedone-100daysofnautobot-nautobot-activity-7298180745032843264-qVWm?utm_source=share&utm_medium=member_desktop&rcm=ACoAAABlOvsB0pG8gGI-zu-Va8eLqU8iSheIqZw)
+- M'bra Kouame Djan [LinkedIn Post](https://www.linkedin.com/posts/m-bra-kouame-djan-78760733_jobstobedone-100daysofnautobot-activity-7298307167927894018-oxKv?utm_source=share&utm_medium=member_desktop&rcm=ACoAAABlOvsB0pG8gGI-zu-Va8eLqU8iSheIqZw)
+
 
 
 
