@@ -8,6 +8,7 @@
 - [Hunter Kanzelberger](https://www.linkedin.com/posts/hunter-kanzelberger-b37582182_jobstobedone-100daysofnautobot-activity-7298170986447679489-xXE9?utm_source=share&utm_medium=member_desktop&rcm=ACoAAABlOvsB0pG8gGI-zu-Va8eLqU8iSheIqZw)
 - [Adrian Arumugam](https://www.linkedin.com/feed/update/urn:li:activity:7298391729802551298?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7298391729802551298%2C7298581504526274560%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287298581504526274560%2Curn%3Ali%3Aactivity%3A7298391729802551298%29)
 - [Ioannais Theodoridis](https://www.linkedin.com/feed/update/urn:li:activity:7298391729802551298?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7298391729802551298%2C7298435273711886336%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287298435273711886336%2Curn%3Ali%3Aactivity%3A7298391729802551298%29)
+- [Hung Dinh (Dean)](https://www.linkedin.com/feed/update/urn:li:activity:7298391729802551298?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7298391729802551298%2C7298869529281970176%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287298869529281970176%2Curn%3Ali%3Aactivity%3A7298391729802551298%29)
 
 
 
