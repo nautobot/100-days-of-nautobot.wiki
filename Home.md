@@ -11,9 +11,15 @@
 - [Hung Dinh (Dean)](https://www.linkedin.com/feed/update/urn:li:activity:7298391729802551298?commentUrn=urn%3Ali%3Acomment%3A%28activity%3A7298391729802551298%2C7298869529281970176%29&dashCommentUrn=urn%3Ali%3Afsd_comment%3A%287298869529281970176%2Curn%3Ali%3Aactivity%3A7298391729802551298%29)
 - [Nolan Torres](https://www.linkedin.com/posts/nolan-torres-6b5b0921_github-nautobot100-days-of-nautobot-activity-7299042451342729216--fjA?utm_source=share&utm_medium=member_desktop&rcm=ACoAAABlOvsB0pG8gGI-zu-Va8eLqU8iSheIqZw)
 
-## Segment 1 Hall of Fame - March 2025
+## Segment 1 & 2 Hall of Fame - March 2025
 
 - [Florian Löhden](https://www.linkedin.com/posts/florian-loehden_github-nautobot100-days-of-nautobot-activity-7298020117982920705-_En5?utm_source=share&utm_medium=member_desktop&rcm=ACoAAABlOvsB0pG8gGI-zu-Va8eLqU8iSheIqZw)
+- [Hunter Kanzelberger](https://www.linkedin.com/posts/hunter-kanzelberger-b37582182_jobstobedone-100daysofnautobot-ugcPost-7308280621821239296-vLOY?utm_source=share&utm_medium=member_desktop&rcm=ACoAAABlOvsB0pG8gGI-zu-Va8eLqU8iSheIqZw)
+
+## Blog Posts
+
+- [100 Days of Nautobot by Florian](https://medium.com/@florian.loehden/100-days-of-nautobot-175915146de5)
+- [100 Days of Nautobot - Advanced Jobs by Florian](https://medium.com/@florian.loehden/100-days-of-nautobot-advanced-jobs-c5433ffa1d00)
 
 
 
