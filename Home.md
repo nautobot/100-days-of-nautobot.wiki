@@ -22,7 +22,6 @@
 
 - [100 Days of Nautobot by Florian](https://medium.com/@florian.loehden/100-days-of-nautobot-175915146de5)
 - [100 Days of Nautobot - Advanced Jobs by Florian](https://medium.com/@florian.loehden/100-days-of-nautobot-advanced-jobs-c5433ffa1d00)
-
-
+- [Nautobot challenge — the basics of applications](https://medium.com/@florian.loehden/nautobot-challenge-the-basics-of-applications-4a4eab7a5d73)
 
  
