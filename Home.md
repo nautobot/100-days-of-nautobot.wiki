@@ -18,6 +18,17 @@
 - [Hunter Kanzelberger](https://www.linkedin.com/posts/hunter-kanzelberger-b37582182_jobstobedone-100daysofnautobot-ugcPost-7308280621821239296-vLOY?utm_source=share&utm_medium=member_desktop&rcm=ACoAAABlOvsB0pG8gGI-zu-Va8eLqU8iSheIqZw)
 - [Saeed Ali](https://www.linkedin.com/posts/saeed-ali-84398951_i-have-completed-40-days-of-the-nautobot-activity-7308149896350453762-JkVx?utm_source=share&utm_medium=member_desktop&rcm=ACoAAABlOvsB0pG8gGI-zu-Va8eLqU8iSheIqZw)
 
+## Segment 1, 2, and 3 Hall of Fame - April 2025
+
+- [Florian Löhden](https://www.linkedin.com/posts/florian-loehden_jobstobedone-100daysofnautobot-activity-7318384095422500865-lWoa?utm_source=share&utm_medium=member_desktop&rcm=ACoAAABlOvsB0pG8gGI-zu-Va8eLqU8iSheIqZw)
+- [M'bra Kouame DJAN](https://www.linkedin.com/posts/m-bra-kouame-djan-78760733_jobstobedone-100daysofnautobot-activity-7316636226491473920-zw33?utm_source=share&utm_medium=member_desktop&rcm=ACoAAABlOvsB0pG8gGI-zu-Va8eLqU8iSheIqZw)
+- [Nolan Torres](https://www.linkedin.com/posts/nolan-torres-6b5b0921_jobstobedone-100daysofnautobot-activity-7318994789515816961-jcYa?utm_source=share&utm_medium=member_desktop&rcm=ACoAAABlOvsB0pG8gGI-zu-Va8eLqU8iSheIqZw)
+- [Mohammed Ashfaq Mohsin](https://www.linkedin.com/posts/mohammed-ashfaq-mohsin_jobstobedone-100daysofnautobot-nautobot-activity-7318878794247720961-a1lR?utm_source=share&utm_medium=member_desktop&rcm=ACoAAABlOvsB0pG8gGI-zu-Va8eLqU8iSheIqZw)
+- [Dwayne Camacho](https://www.linkedin.com/posts/dwayne-camacho-7260b39a_jobstobedone-100daysofnautobot-activity-7314721850440249344-JGrT?utm_source=share&utm_medium=member_desktop&rcm=ACoAAABlOvsB0pG8gGI-zu-Va8eLqU8iSheIqZw)
+- [Justin Kelly](https://www.linkedin.com/posts/activity-7313394237075558401-Fk3n?utm_source=share&utm_medium=member_desktop&rcm=ACoAAABlOvsB0pG8gGI-zu-Va8eLqU8iSheIqZw)
+- [Christina Lang](https://www.linkedin.com/posts/christina-lang25_jobstobedone-100daysofnautobot-activity-7319695255866380288-kplJ?utm_source=share&utm_medium=member_desktop&rcm=ACoAAABlOvsB0pG8gGI-zu-Va8eLqU8iSheIqZw)
+
+
 ## Blog Posts
 
 - [100 Days of Nautobot by Florian](https://medium.com/@florian.loehden/100-days-of-nautobot-175915146de5)
