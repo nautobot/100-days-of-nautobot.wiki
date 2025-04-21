@@ -27,6 +27,7 @@
 - [Dwayne Camacho](https://www.linkedin.com/posts/dwayne-camacho-7260b39a_jobstobedone-100daysofnautobot-activity-7314721850440249344-JGrT?utm_source=share&utm_medium=member_desktop&rcm=ACoAAABlOvsB0pG8gGI-zu-Va8eLqU8iSheIqZw)
 - [Justin Kelly](https://www.linkedin.com/posts/activity-7313394237075558401-Fk3n?utm_source=share&utm_medium=member_desktop&rcm=ACoAAABlOvsB0pG8gGI-zu-Va8eLqU8iSheIqZw)
 - [Christina Lang](https://www.linkedin.com/posts/christina-lang25_jobstobedone-100daysofnautobot-activity-7319695255866380288-kplJ?utm_source=share&utm_medium=member_desktop&rcm=ACoAAABlOvsB0pG8gGI-zu-Va8eLqU8iSheIqZw)
+- [Hunter Kanzelberger](https://www.linkedin.com/posts/hunter-kanzelberger-b37582182_jobstobedone-100daysofnautobot-activity-7318436767462764544-Nwsp?utm_source=share&utm_medium=member_desktop&rcm=ACoAAABlOvsB0pG8gGI-zu-Va8eLqU8iSheIqZw)
 
 
 ## Blog Posts
