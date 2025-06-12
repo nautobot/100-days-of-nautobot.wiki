@@ -30,6 +30,11 @@
 - [Hunter Kanzelberger](https://www.linkedin.com/posts/hunter-kanzelberger-b37582182_jobstobedone-100daysofnautobot-activity-7318436767462764544-Nwsp?utm_source=share&utm_medium=member_desktop&rcm=ACoAAABlOvsB0pG8gGI-zu-Va8eLqU8iSheIqZw)
 
 
+## Nautobot Challenge Victor (People Who Completed the Challenge!)
+[NTC Graduation Manner](https://www.linkedin.com/posts/network-to-code_nautobot-100daysofnautobot-networkautomation-activity-7338612524298260480-2DFk?utm_source=share&utm_medium=member_desktop&rcm=ACoAAABlOvsB0pG8gGI-zu-Va8eLqU8iSheIqZw)
+
+- [Florian Löhden](https://www.linkedin.com/posts/florian-loehden_containerlab-jobstobedone-100daysofnautobot-activity-7338580366724673537-U6pO?utm_source=share&utm_medium=member_desktop&rcm=ACoAAABlOvsB0pG8gGI-zu-Va8eLqU8iSheIqZw)
+
 ## Blog Posts
 
 - [100 Days of Nautobot by Florian](https://medium.com/@florian.loehden/100-days-of-nautobot-175915146de5)
