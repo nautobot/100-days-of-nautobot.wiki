@@ -34,6 +34,7 @@
 [NTC Graduation Manner](https://www.linkedin.com/posts/network-to-code_nautobot-100daysofnautobot-networkautomation-activity-7338612524298260480-2DFk?utm_source=share&utm_medium=member_desktop&rcm=ACoAAABlOvsB0pG8gGI-zu-Va8eLqU8iSheIqZw)
 
 - [Florian Löhden](https://www.linkedin.com/posts/florian-loehden_containerlab-jobstobedone-100daysofnautobot-activity-7338580366724673537-U6pO?utm_source=share&utm_medium=member_desktop&rcm=ACoAAABlOvsB0pG8gGI-zu-Va8eLqU8iSheIqZw)
+- [Christian Lang](https://www.linkedin.com/posts/christina-lang25_100daysofnautobot-nautobot-100dayschallenge-activity-7341494011301371906-ZetE?utm_source=share&utm_medium=member_desktop&rcm=ACoAAABlOvsB0pG8gGI-zu-Va8eLqU8iSheIqZw)
 
 ## Blog Posts
 
