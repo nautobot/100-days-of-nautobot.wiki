@@ -35,6 +35,7 @@
 
 - [Florian Löhden](https://www.linkedin.com/posts/florian-loehden_containerlab-jobstobedone-100daysofnautobot-activity-7338580366724673537-U6pO?utm_source=share&utm_medium=member_desktop&rcm=ACoAAABlOvsB0pG8gGI-zu-Va8eLqU8iSheIqZw)
 - [Christian Lang](https://www.linkedin.com/posts/christina-lang25_100daysofnautobot-nautobot-100dayschallenge-activity-7341494011301371906-ZetE?utm_source=share&utm_medium=member_desktop&rcm=ACoAAABlOvsB0pG8gGI-zu-Va8eLqU8iSheIqZw)
+- [Dwayne Camacho](https://www.linkedin.com/posts/dwayne-camacho-7260b39a_networkautomation-automatethemundane-netdevops-activity-7341936364638158849-NT4U?utm_source=share&utm_medium=member_desktop&rcm=ACoAAABlOvsB0pG8gGI-zu-Va8eLqU8iSheIqZw)
 
 ## Blog Posts
 
