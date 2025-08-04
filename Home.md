@@ -50,4 +50,8 @@
 ## Inspired by the Project
 
 - [Nautobot Auto Provisioner](https://pypi.org/project/nautobot-auto-provisioner/) [LinkedIn Post](https://www.linkedin.com/posts/dwayne-camacho-7260b39a_100daysofnautobot-nautobot-netdevops-activity-7347025044906143744-Chw-/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAABlOvsB0pG8gGI-zu-Va8eLqU8iSheIqZw) 
- 
+
+## Other Links
+
+- [Nautobot Workshop Blog Series by Byrn Baker](https://www.youtube.com/watch?v=MqFuY3SriPE&list=PLsak5xdZLEd4mCMfNYhR9ML7EPjq4eLwW)
+
