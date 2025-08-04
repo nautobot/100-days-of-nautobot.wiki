@@ -47,4 +47,7 @@
 - [100 Days of Nautobot — Advanced Nautobot Apps](https://medium.com/@florian.loehden/100-days-of-nautobot-advanced-nautobot-apps-451a378fa30c)
 - [Nautobot Challenge - The last segment](https://medium.com/@florian.loehden/nautobot-challenge-the-last-segment-1f0526bde131)
 
+## Inspired by the Project
+
+- [Nautobot Auto Provisioner](https://pypi.org/project/nautobot-auto-provisioner/) [LinkedIn Post](https://www.linkedin.com/posts/dwayne-camacho-7260b39a_100daysofnautobot-nautobot-netdevops-activity-7347025044906143744-Chw-/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAABlOvsB0pG8gGI-zu-Va8eLqU8iSheIqZw) 
  
